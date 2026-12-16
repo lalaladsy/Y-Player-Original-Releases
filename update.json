@@ -1,0 +1,29 @@
+{
+  "stable": {
+    "version": "1.0.263",
+    "versionCode": 740,
+    "apkUrl": "https://github.com/lalaladsy/Y-Player-Original-Releases/releases/download/v1.0.263/Y-PLAYER-1.0.263-original.apk",
+    "sha256": "11a359efef30d1593db4e7721337451c6dad90dc9576ba400ca1dbcbbfc69c41",
+    "notes": "## 1.0.263\n\n- 备份与还原新增图标库：整个图标库（图标图片、分组、服务器绑定）与云端图标库目录一起备份\n- 更新通道按发行版分仓：正式版 / 原包版各自读取自己的更新源",
+    "editions": [
+      {
+        "id": "original",
+        "name": "原包版",
+        "packageName": "com.YellowGoose.BaiPiao",
+        "version": "1.0.263",
+        "versionCode": 740,
+        "apkUrl": "https://github.com/lalaladsy/Y-Player-Original-Releases/releases/download/v1.0.263/Y-PLAYER-1.0.263-original.apk",
+        "sha256": "11a359efef30d1593db4e7721337451c6dad90dc9576ba400ca1dbcbbfc69c41",
+        "notes": "## 1.0.263\n\n- 备份与还原新增图标库：整个图标库（图标图片、分组、服务器绑定）与云端图标库目录一起备份\n- 更新通道按发行版分仓：正式版 / 原包版各自读取自己的更新源"
+      }
+    ]
+  },
+  "beta": {
+    "version": "1.0.263-beta",
+    "versionCode": 740,
+    "apkUrl": "",
+    "sha256": "",
+    "notes": "内部测试版（独立包名 com.YellowGoose.BaiPiao.beta + 独立签名），仅用于自测，应用内更新通道不会拉取。"
+  },
+  "updated": "2026-12-16"
+}
